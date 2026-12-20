@@ -3,18 +3,10 @@ trustPolicy: no-downgrade
 # These releases have no provenance, but an earlier release of the package has it.
 # Remove an entry when the lockfile no longer holds its version.
 trustPolicyExclude:
-  - "@wdio/config@9.18.0"
-  - "@wdio/logger@9.18.0"
-  - "@wdio/protocols@9.16.2"
-  - "@wdio/repl@9.16.2"
-  - "@wdio/types@9.16.2"
-  - "@wdio/utils@9.18.0"
   - semver@6.3.1
   - undici@6.21.3
-  - webdriver@9.18.0
-  - webdriverio@9.18.4
+  - undici-types@6.21.0
 # The build and the tests pass without these build scripts.
 allowBuilds:
   edgedriver: false
-  esbuild: false
   geckodriver: false
