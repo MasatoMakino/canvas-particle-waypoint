@@ -3,7 +3,6 @@ trustPolicy: no-downgrade
 # These releases have no provenance, but an earlier release of the package has it.
 # Remove an entry when the lockfile no longer holds its version.
 trustPolicyExclude:
-  - semver@6.3.1
   - undici@6.21.3
   - undici-types@6.21.0
 # The build and the tests pass without these build scripts.

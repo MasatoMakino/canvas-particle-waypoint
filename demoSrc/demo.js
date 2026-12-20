@@ -4,6 +4,7 @@ import { Easing } from "@tweenjs/tween.js";
 import GUI from "lil-gui";
 import { Canvas2DParticleGenerator } from "../esm/index.js";
 import { getCircle, getHeartPath, getTriangle } from "./SamplePath.js";
+import circleUrl from "./circle.png";
 import { initCanvas, initWay } from "./common.js";
 
 /**
@@ -31,7 +32,7 @@ const onDomContentsLoaded = () => {
  */
 const initGenerator = (way, canvas) => {
   const img = new Image();
-  img.src = "./circle.png";
+  img.src = circleUrl;
 
   const generator = new Canvas2DParticleGenerator(
     canvas.getContext("2d"),
