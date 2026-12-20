@@ -5,3 +5,6 @@
 .vscode/
 AGENTS.md
 CLAUDE.md
+
+# pnpm generates the lockfile.
+pnpm-lock.yaml

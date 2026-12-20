@@ -24,28 +24,32 @@
   },
   "devDependencies": {
     "@masatomakino/gulptask-demo-page": "^0.10.0",
+    "@masatomakino/raf-ticker": "0.6.1",
     "@tweenjs/tween.js": "^25.0.0",
     "@vitest/browser": "*",
     "@vitest/coverage-istanbul": "^3.0.2",
+    "babel-loader": "10.0.0",
     "browser-sync": "^3.0.2",
     "lil-gui": "^0.20.0",
     "prettier": "^3.3.3",
+    "source-map-loader": "5.0.0",
     "typedoc": "^0.28.0",
     "typescript": "^5.5.4",
+    "vitest": "3.2.4",
     "webdriverio": "^9.0.1"
   },
   "scripts": {
     "test": "vitest --run",
     "test:watch": "vitest",
     "coverage": "vitest --coverage --run",
-    "start:dev": "npm run server & npm run watch:tsc & npm run watch:demo",
-    "build": "npm run buildTS && npm run demo && npm run typedocs",
-    "demo": "npx @masatomakino/gulptask-demo-page",
+    "start:dev": "pnpm run server & pnpm run watch:tsc & pnpm run watch:demo",
+    "build": "pnpm run buildTS && pnpm run demo && pnpm run typedocs",
+    "demo": "gulptask-demo-page",
     "buildTS": "tsc",
-    "typedocs": "npx typedoc --out ./docs/api src/index.ts",
-    "server": "npx browser-sync ./docs/demo -w --no-open",
-    "watch:demo": "npm run demo -- -W",
-    "watch:tsc": "npx tsc -W --incremental",
+    "typedocs": "typedoc --out ./docs/api src/index.ts",
+    "server": "browser-sync ./docs/demo -w --no-open",
+    "watch:demo": "pnpm run demo -W",
+    "watch:tsc": "tsc -W --incremental",
     "pre-commit": "prettier --write --ignore-unknown"
   },
   "bugs": {
@@ -55,5 +59,6 @@
   "directories": {
     "doc": "docs",
     "lib": "esm"
-  }
+  },
+  "packageManager": "pnpm@12.16.1"
 }
