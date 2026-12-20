@@ -181,7 +181,7 @@ importers:
         version: 25.0.0
       '@vitest/browser-webdriverio':
         specifier: ^5.0.0
-        version: 5.0.0(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))(vitest@5.1.2)(webdriverio@10.2.0(supports-color@8.1.1)(yauzl@2.10.0))
+        version: 5.0.0(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))(vitest@5.1.2)(webdriverio@10.2.0(supports-color@8.1.1)(yauzl@2.10.0))
       '@vitest/coverage-istanbul':
         specifier: 5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -208,7 +208,7 @@ importers:
         version: 5.8.3
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+        version: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
       webdriverio:
         specifier: ^10.2.0
         version: 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
@@ -1317,6 +1317,11 @@ packages:
 
   acorn@8.11.3:
     resolution: {integrity: sha512-Y9rRfJG5jcKOE0CLisYbojUjIrIEE7AGMzA/Sm4BslANhbS+cDMpgBdcPT91oJ7OuJ9hYJBx59RjbhxVnrF8Xg==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
     engines: {node: '>=0.4.0'}
     hasBin: true
 
@@ -2783,8 +2788,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.26.0:
-    resolution: {integrity: sha512-dytTGoE2oHgbNV9nTzgBEPaqAWvcJNl66VZ0BkJqlvp71IjO8CxdBx/ykCNb47cLnCmCvRZ6ZR0tLkqvZCdVBQ==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -4148,10 +4153,10 @@ snapshots:
     dependencies:
       '@types/node': 22.20.8
 
-  '@vitest/browser-webdriverio@5.0.0(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))(vitest@5.1.2)(webdriverio@10.2.0(supports-color@8.1.1)(yauzl@2.10.0))':
+  '@vitest/browser-webdriverio@5.0.0(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))(vitest@5.1.2)(webdriverio@10.2.0(supports-color@8.1.1)(yauzl@2.10.0))':
     dependencies:
-      '@vitest/browser': 5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+      '@vitest/browser': 5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))(vitest@5.1.2)
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
       webdriverio: 10.2.0(supports-color@8.1.1)(yauzl@2.10.0)
     transitivePeerDependencies:
       - bufferutil
@@ -4159,17 +4164,17 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
       '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
       ws: 8.23.2
     transitivePeerDependencies:
       - bufferutil
@@ -4186,7 +4191,7 @@ snapshots:
       magicast: 0.5.5
       obug: 3.0.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
 
   '@vitest/istanbul-lib-coverage@2.1.2': {}
 
@@ -4209,14 +4214,14 @@ snapshots:
       '@vitest/istanbul-lib-coverage': 2.1.2
       obug: 3.0.0
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))':
+  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1)
+      vite: 8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1)
 
   '@vitest/pretty-format@5.1.2':
     dependencies:
@@ -4232,7 +4237,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.1
-      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+      vitest: 5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
 
   '@vitest/utils@5.1.2':
     dependencies:
@@ -4392,6 +4397,8 @@ snapshots:
       acorn: 8.11.3
 
   acorn@8.11.3: {}
+
+  acorn@8.19.2: {}
 
   agent-base@9.0.0: {}
 
@@ -5861,13 +5868,13 @@ snapshots:
       jest-worker: 27.5.1
       schema-utils: 3.3.0
       serialize-javascript: 6.0.2
-      terser: 5.26.0
+      terser: 5.51.4
       webpack: 5.94.0
 
-  terser@5.26.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.5
-      acorn: 8.11.3
+      acorn: 8.19.2
       commander: 2.20.3
       source-map-support: 0.5.21
 
@@ -5969,7 +5976,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1):
+  vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -5981,13 +5988,13 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
-      terser: 5.26.0
+      terser: 5.51.4
       yaml: 2.8.1
 
-  vitest@5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1)):
+  vitest@5.1.2(@types/node@22.20.8)(@vitest/browser-webdriverio@5.0.0)(@vitest/coverage-istanbul@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1)):
     dependencies:
       '@types/chai': 5.2.2
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -5998,11 +6005,11 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1)
+      vite: 8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 22.20.8
-      '@vitest/browser-webdriverio': 5.0.0(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.26.0)(yaml@2.8.1))(vitest@5.1.2)(webdriverio@10.2.0(supports-color@8.1.1)(yauzl@2.10.0))
+      '@vitest/browser-webdriverio': 5.0.0(vite@8.4.2(@types/node@22.20.8)(jiti@2.7.0)(terser@5.51.4)(yaml@2.8.1))(vitest@5.1.2)(webdriverio@10.2.0(supports-color@8.1.1)(yauzl@2.10.0))
       '@vitest/coverage-istanbul': 5.1.2(vitest@5.1.2)
       '@vitest/ui': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:
