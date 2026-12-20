@@ -20,7 +20,7 @@
   "author": "MasatoMakino <unagiinu.g@gmail.com>",
   "license": "MIT",
   "peerDependencies": {
-    "@masatomakino/particle-waypoint": "0.6.0 - 0.8.x"
+    "@masatomakino/particle-waypoint": "0.6.0 - 0.9.x"
   },
   "devDependencies": {
     "@masatomakino/demo-showcase": "^0.1.4",
