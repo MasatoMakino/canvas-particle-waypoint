@@ -30,7 +30,6 @@
     "@vitest/coverage-istanbul": "5.1.2",
     "lil-gui": "^0.20.0",
     "prettier": "^3.3.3",
-    "typedoc": "^0.28.0",
     "typescript": "^5.5.4",
     "vitest": "5.1.2",
     "webdriverio": "^10.2.0"
@@ -40,10 +39,9 @@
     "test:watch": "vitest",
     "coverage": "vitest --coverage --run",
     "start:dev": "pnpm run server & pnpm run watch:tsc",
-    "build": "pnpm run buildTS && pnpm run demo && pnpm run typedocs",
+    "build": "pnpm run buildTS && pnpm run demo",
     "demo": "demo-showcase build --distDir ./docs/demo",
     "buildTS": "tsc",
-    "typedocs": "typedoc --out ./docs/api src/index.ts",
     "server": "demo-showcase dev --host 0.0.0.0 --port 3000",
     "watch:tsc": "tsc -W --incremental",
     "pre-commit": "prettier --write --ignore-unknown"
