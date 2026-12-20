@@ -5,7 +5,10 @@
     "module": "Node16",
     "declaration": true /* Generates corresponding '.d.ts' file. */,
     "declarationMap": true /* Generates a sourcemap for each corresponding '.d.ts' file. */,
+    "rootDir": "./src",
     "outDir": "./esm" /* Redirect output structure to the directory. */,
+
+    "strict": true,
 
     /* Module Resolution Options */
     "moduleResolution": "Node16",
