@@ -81,8 +81,8 @@ export class Canvas2DParticleGenerator extends ParticleGenerator {
       this.particleContainer.particles.length === 0
     )
       return;
-    this.particleContainer.particles.forEach((p: Canvas2DParticle) => {
-      p.draw();
+    this.particleContainer.particles.forEach((p) => {
+      (p as Canvas2DParticle).draw();
     });
   }
 }

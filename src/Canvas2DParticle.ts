@@ -2,10 +2,11 @@ import { Particle } from "@masatomakino/particle-waypoint";
 import { MapElement } from "./Canvas2DParticleGenerator.js";
 
 export class Canvas2DParticle extends Particle {
-  protected ctx: CanvasRenderingContext2D;
-  protected bitmap: MapElement;
-  protected positionX: number;
-  protected positionY: number;
+  // init() sets ctx and bitmap, and dispose() clears them. update() sets the position.
+  protected ctx!: CanvasRenderingContext2D;
+  protected bitmap!: MapElement;
+  protected positionX!: number;
+  protected positionY!: number;
 
   protected r: number = 0.0;
   //媒介変数tに応じた回転量
@@ -19,7 +20,7 @@ export class Canvas2DParticle extends Particle {
     ctx: CanvasRenderingContext2D,
     bitmap: MapElement,
     rangeR: number,
-    rangeRotationSpeed: number
+    rangeRotationSpeed: number,
   ): void {
     this.ctx = ctx;
     this.bitmap = bitmap;
@@ -33,7 +34,7 @@ export class Canvas2DParticle extends Particle {
 
   update(t: number): number {
     const n = super.update(t);
-    const pos = this.path.getPoint(n);
+    const pos = this.path.getPoint(n)!;
 
     this.positionX = pos[0];
     this.positionY = pos[1];
@@ -57,7 +58,7 @@ export class Canvas2DParticle extends Particle {
 
   dispose(): void {
     super.dispose();
-    this.ctx = null;
-    this.bitmap = null;
+    this.ctx = null!;
+    this.bitmap = null!;
   }
 }
