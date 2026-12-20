@@ -15,8 +15,8 @@ devcontainer exec --workspace-folder . pnpm run buildTS               # compile 
 devcontainer exec --workspace-folder . pnpm test                      # run the browser tests
 devcontainer exec --workspace-folder . pnpm test __test__/Canvas2DParticle.spec.ts  # run one test file
 devcontainer exec --workspace-folder . pnpm run coverage              # run the tests with coverage
-devcontainer exec --workspace-folder . pnpm run build                 # build the module, the demo, and the API docs
-devcontainer exec --workspace-folder . pnpm run start:dev             # watch the sources and serve docs/demo on port 3000
+devcontainer exec --workspace-folder . pnpm run build                 # build the module and the demo
+devcontainer exec --workspace-folder . pnpm run start:dev             # watch the sources and serve the demo on port 3000
 ```
 
 To find the host port of the development server, run `docker port <container> 3000`.
