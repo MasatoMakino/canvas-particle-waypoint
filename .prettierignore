@@ -1,0 +1,7 @@
+# The DevContainer mounts these paths read-only, so the pre-commit hook cannot write them.
+.claude/
+.devcontainer/
+.github/
+.vscode/
+AGENTS.md
+CLAUDE.md
