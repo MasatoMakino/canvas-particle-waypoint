@@ -168,14 +168,14 @@ importers:
     dependencies:
       '@masatomakino/particle-waypoint':
         specifier: 0.6.0 - 0.9.x
-        version: 0.9.0(@masatomakino/raf-ticker@0.6.1)(eventemitter3@5.0.4)
+        version: 0.9.0(@masatomakino/raf-ticker@0.6.4)(eventemitter3@5.0.4)
     devDependencies:
       '@masatomakino/demo-showcase':
         specifier: ^0.1.4
         version: 0.1.4(@types/node@22.20.8)(jiti@2.7.0)
       '@masatomakino/raf-ticker':
-        specifier: 0.6.1
-        version: 0.6.1
+        specifier: 0.6.4
+        version: 0.6.4
       '@tweenjs/tween.js':
         specifier: ^25.0.0
         version: 25.0.0
@@ -257,8 +257,8 @@ packages:
       '@masatomakino/raf-ticker': 0.5.3 - 0.6.x
       eventemitter3: ^5.0.1
 
-  '@masatomakino/raf-ticker@0.6.1':
-    resolution: {integrity: sha512-/32m35A36yD+8J36D85e7s54x4IiuOsrBlJj47gnQP80Oq+8G2dWJmogVDb0XQ7Ug+KHG/KOJNMPNzEIU0EJcg==}
+  '@masatomakino/raf-ticker@0.6.4':
+    resolution: {integrity: sha512-D5vGV0rb6ZK7AHO0YK8shZMANKOVZdUeYiH1SIzQXR0KCrvOrajkf40nFpxgaHKJifEwGRbF0pB35vk5MdU4zw==}
 
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
@@ -1681,12 +1681,12 @@ snapshots:
       - tsx
       - yaml
 
-  '@masatomakino/particle-waypoint@0.9.0(@masatomakino/raf-ticker@0.6.1)(eventemitter3@5.0.4)':
+  '@masatomakino/particle-waypoint@0.9.0(@masatomakino/raf-ticker@0.6.4)(eventemitter3@5.0.4)':
     dependencies:
-      '@masatomakino/raf-ticker': 0.6.1
+      '@masatomakino/raf-ticker': 0.6.4
       eventemitter3: 5.0.4
 
-  '@masatomakino/raf-ticker@0.6.1':
+  '@masatomakino/raf-ticker@0.6.4':
     dependencies:
       eventemitter3: 5.0.4
 
