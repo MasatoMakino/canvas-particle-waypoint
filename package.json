@@ -30,7 +30,7 @@
     "@vitest/coverage-istanbul": "5.1.2",
     "lil-gui": "^0.20.0",
     "prettier": "^3.3.3",
-    "typescript": "^5.5.4",
+    "typescript": "^7.0.2",
     "vitest": "5.1.2",
     "webdriverio": "^10.2.0"
   },
