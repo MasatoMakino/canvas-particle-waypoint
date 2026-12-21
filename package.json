@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@masatomakino/demo-showcase": "^0.1.4",
-    "@masatomakino/raf-ticker": "0.6.1",
+    "@masatomakino/raf-ticker": "0.6.4",
     "@tweenjs/tween.js": "^25.0.0",
     "@vitest/browser-webdriverio": "^5.0.0",
     "@vitest/coverage-istanbul": "5.1.2",
