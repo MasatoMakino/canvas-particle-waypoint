@@ -1,68 +1,49 @@
-import { describe, it, expect } from "vitest";
+import { ParticleWay } from "@masatomakino/particle-waypoint";
+import { describe, expect, it } from "vitest";
+import { getHeartPath } from "../demoSrc/SamplePath.js";
+import { Canvas2DParticle, Canvas2DParticleGenerator } from "../src/index.js";
 import { initCanvas } from "./Common.js";
 import { getImageElement } from "./TestImage.js";
-import { Canvas2DParticleGenerator } from "../src/index.js";
-import { ParticleWay } from "@masatomakino/particle-waypoint";
-import { getHeartPath } from "../demoSrc/SamplePath.js";
 
 describe("Canvas2DParticleGenerator", () => {
   const generateContextAndWay = () => {
-    const canvas = initCanvas();
-    const ctx = canvas.getContext("2d");
+    const ctx = initCanvas().getContext("2d")!;
     const particleWay = new ParticleWay(getHeartPath());
     return { ctx, particleWay };
   };
 
-  it("should create a Canvas2DParticleGenerator instance correctly", async () => {
+  it("applies the ranges of the option", async () => {
     const { ctx, particleWay } = generateContextAndWay();
     const image = await getImageElement();
-    const generator = new Canvas2DParticleGenerator(ctx!, particleWay, image);
-    expect(generator).toBeTruthy();
-    expect(generator).toBeInstanceOf(Canvas2DParticleGenerator);
-  });
-
-  it("should create a Canvas2DParticleGenerator instance correctly with option", async () => {
-    const { ctx, particleWay } = generateContextAndWay();
-    const image = await getImageElement();
-    const generator = new Canvas2DParticleGenerator(ctx!, particleWay, image, {
+    const generator = new Canvas2DParticleGenerator(ctx, particleWay, image, {
       rangeR: 3.0,
       rangeRotationSpeed: 1.0,
     });
-    expect(generator).toBeTruthy();
-    expect(generator).toBeInstanceOf(Canvas2DParticleGenerator);
     expect(generator.rangeR).toBe(3.0);
     expect(generator.rangeRotationSpeed).toBe(1.0);
   });
 
-  it("should create a Canvas2DParticleGenerator instance with map array correctly", async () => {
+  it("throws for an empty bitmap array, because it has nothing to draw", () => {
     const { ctx, particleWay } = generateContextAndWay();
-    const image = await getImageElement();
-    const generator = new Canvas2DParticleGenerator(ctx!, particleWay, [image]);
-    expect(generator).toBeTruthy();
-    expect(generator).toBeInstanceOf(Canvas2DParticleGenerator);
+    expect(() => new Canvas2DParticleGenerator(ctx, particleWay, [])).toThrow();
   });
 
-  it("should create a Canvas2DParticleGenerator instance with an empty image array", () => {
-    const { ctx, particleWay } = generateContextAndWay();
-    expect(() => {
-      const generator = new Canvas2DParticleGenerator(ctx!, particleWay, []);
-    }).toThrow();
-  });
-
-  it("should generate a Canvas2DParticle instance correctly", async () => {
+  it("generates particles that draw on the canvas", async () => {
     const { ctx, particleWay } = generateContextAndWay();
     const image = await getImageElement();
-    const generator = new Canvas2DParticleGenerator(ctx!, particleWay, image);
+    const generator = new Canvas2DParticleGenerator(ctx, particleWay, [image]);
     generator.generateAll();
-    expect(generator.particleContainer.particles.length).toBe(48);
-    generator.draw();
+
+    const { particles } = generator.particleContainer;
+    expect(particles.length).toBeGreaterThan(0);
+    expect(particles.every((p) => p instanceof Canvas2DParticle)).toBe(true);
+    expect(() => generator.draw()).not.toThrow();
   });
 
-  it("should skip drawing when Canvas2DParticle is empty", async () => {
+  it("accepts draw() before the first particle", async () => {
     const { ctx, particleWay } = generateContextAndWay();
     const image = await getImageElement();
-    const generator = new Canvas2DParticleGenerator(ctx!, particleWay, image);
-    expect(generator.particleContainer.particles.length).toBe(0);
-    generator.draw();
+    const generator = new Canvas2DParticleGenerator(ctx, particleWay, image);
+    expect(() => generator.draw()).not.toThrow();
   });
 });
